@@ -1,6 +1,0 @@
-{
-  "name": "온기 — 하루 한 가지 감동 일기",
-  "description": "하루에 감동적인 일 한 가지를 기록하면 AI가 따뜻한 위로 편지와 감정에 어울리는 음악을 추천해 주는 웹 브라우저 저장 기반 감성일기 앱입니다.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
